@@ -14,7 +14,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install ruff black
-      - run: ruff check . && black --check .
+      - run: ruff check --extend-select E402 . && black --check .
 
   test:
     needs: lint
