@@ -1248,11 +1248,9 @@ Multi-stage build splits:
 
 > "Why retail demand forecasting?" will be asked. Know the answer without thinking.
 
-### The Problem Vaylo Solves
+### The Decision Behind the Forecast
 
-Vaylo is an AI-driven CRM/inventory platform for retail businesses. Its value proposition: replace spreadsheet-based inventory decisions with model-driven ones.
-
-The specific decision the forecast powers: **how much stock to order, for which product, for which store, 30 days in advance**.
+This is a demo use case on public Kaggle data. The specific decision the forecast powers: **how much stock to order, for which product, for which store, 30 days in advance**.
 
 This is a real business decision with a real cost when wrong:
 
